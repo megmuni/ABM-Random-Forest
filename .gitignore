@@ -1,3 +1,9 @@
+# ignore things copied in from the ABM repo / created by RF_ABM.sh
+output/
+build/
+configFiles/
+scripts/
+
 # ignore files that have to do with outputted data
 *.png
 samples/
@@ -6,3 +12,13 @@ day*.xlsx
 input_home.xlsx
 input_home_filtered.xlsx
 output_home/
+rf_results_summary.xlsx
+
+# driver job logs
+RF_ABM_driver_*.out
+RF_ABM_driver_*.err
+
+# Python / editor clutter
+__pycache__/
+.spyproject/
+~$*.xlsx

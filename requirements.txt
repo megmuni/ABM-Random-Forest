@@ -1,0 +1,11 @@
+# Python packages for the ABM-Random-Forest workflow
+# Install with: pip install -r requirements.txt
+# if using Conda, manually list the packages by name:
+# conda install -c conda-forge numpy pandas scipy matplotlib seaborn scikit-learn openpyxl
+numpy==2.3.3
+pandas==2.3.2
+scipy==1.16.2
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.9.1
+openpyxl==3.1.5
