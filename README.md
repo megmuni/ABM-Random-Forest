@@ -102,4 +102,4 @@ The following settings can be edited:
 <br>
 
 ## License
-This project is licensed under the *[licence name]* license; see [LICENSE](LICENSE).
+This project is licensed under the MIT license; see [LICENSE](LICENSE).
